@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "★★★☆☆ Waiter pretends the dropped sausage was an accident, portions are 'vet-approved,' and bathroom breaks need an escort — but he saves me the last bite and cries into my fur. Regular for life.";
+  "★★★☆☆ Waiter 'accidentally' drops sausage, portions are vet-approved, bathroom breaks need an escort — but he saves me the last bite, warms my blanket, and cries into my fur. Regular for life.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
